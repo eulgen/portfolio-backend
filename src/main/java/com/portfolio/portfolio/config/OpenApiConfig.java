@@ -54,6 +54,9 @@ public class OpenApiConfig {
             codes.add(ErrorCode.PAYLOAD_TOO_LARGE);
             codes.add(ErrorCode.UNSUPPORTED_MEDIA_TYPE);
         }
+        if (path.equals("/api/contact")) {
+            codes.add(ErrorCode.TOO_MANY_REQUESTS);
+        }
         codes.add(ErrorCode.INTERNAL_ERROR);
         codes.add(ErrorCode.SERVICE_UNAVAILABLE);
 
